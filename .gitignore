@@ -1,0 +1,10 @@
+/target
+**/target
+*.o
+*.exe
+*.pdb
+.vs/
+.vscode/
+*.log
+crashes/
+corpus/
